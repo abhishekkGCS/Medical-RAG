@@ -8,3 +8,5 @@ __pycache__/
 .gitignore
 qdrant_db/
 models/
+*.pdf
+!data/

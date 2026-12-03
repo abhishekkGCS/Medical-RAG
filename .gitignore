@@ -17,3 +17,10 @@ models/
 # OS Specific
 .DS_Store
 Thumbs.db
+.renv/
+.env
+models/
+qdrant_db/
+qdrant_storage/
+__pycache__/
+*.py[cod]
